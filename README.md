@@ -1,5 +1,7 @@
 - 👋 Hi, I’m @yuki319jp
 - I'm N High School Student (2026.4~)
+- Co-Founder of TeamFubuki
+- Developer of Fubuki Browser
 - よわよわえんじにゃー
 
 ### Exploring
