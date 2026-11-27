@@ -6,7 +6,7 @@
 
 ### Exploring
 - Web (Frontend / Backend)
-- Discord Bot
+- Infrastcture
 and more
 
   
