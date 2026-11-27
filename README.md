@@ -11,7 +11,12 @@ and more
 
   
 ### 🌱 I'm learning these technologies:
-<p align="left"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=ts,rust,cpp,swift,svelte,solidjs,react,nextjs,astro,nodejs,deno,vite,vitest,tailwind,docker,flutter,pnpm,git,github&theme=dark&perline=10" alt="Technology Stack" /> </a> </p>
+<p align="left">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,rust,hono,svelte,react&theme=dark" />
+  <br />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=proxmox,kubernetes,docker,argocd&theme=dark" />
+  <img src="https://cdn.simpleicons.org/opentofu" width="48" height="48" />
+</p>
 
 ## Summary
  ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuki319jp&theme=swift) 
